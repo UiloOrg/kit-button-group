@@ -1,0 +1,86 @@
+<script setup lang="ts">
+import { BUTTON_GROUP_KEY, type ButtonSize, type ButtonVariant } from '@uilo/kit-button';
+import { resolveSize, useUiloConfig } from '@uilo/kit-config';
+import { computed, provide } from 'vue';
+
+import type { Props, Slots } from './button-group.types';
+
+const props = withDefaults(defineProps<Props>(), {
+  vertical: false,
+  label: '',
+});
+defineSlots<Slots>();
+
+const config = useUiloConfig();
+const size = computed<ButtonSize>(() =>
+  resolveSize(props.size ?? config.value.size, ['sm', 'md', 'lg'] as const),
+);
+const variant = computed<ButtonVariant | undefined>(() => props.variant);
+
+provide(BUTTON_GROUP_KEY, { size, variant });
+</script>
+
+<template>
+  <div
+    class="u-button-group"
+    :class="{ 'u-button-group--vertical': vertical }"
+    role="group"
+    :aria-label="label || undefined"
+  >
+    <slot />
+  </div>
+</template>
+
+<style scoped>
+.u-button-group {
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.u-button-group--vertical {
+  flex-direction: column;
+}
+
+.u-button-group :deep(.u-button) {
+  border-radius: 0;
+}
+
+.u-button-group :deep(.u-button:not(:first-child)) {
+  margin-inline-start: -1px;
+}
+
+.u-button-group :deep(.u-button:first-child) {
+  border-start-start-radius: var(--uilo-radius-md);
+  border-end-start-radius: var(--uilo-radius-md);
+}
+
+.u-button-group :deep(.u-button:last-child) {
+  border-start-end-radius: var(--uilo-radius-md);
+  border-end-end-radius: var(--uilo-radius-md);
+}
+
+.u-button-group :deep(.u-button:hover),
+.u-button-group :deep(.u-button:focus-visible) {
+  position: relative;
+  z-index: 1;
+}
+
+.u-button-group--vertical :deep(.u-button:not(:first-child)) {
+  margin-inline-start: 0;
+  margin-block-start: -1px;
+}
+
+.u-button-group--vertical :deep(.u-button:first-child) {
+  border-start-start-radius: var(--uilo-radius-md);
+  border-start-end-radius: var(--uilo-radius-md);
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.u-button-group--vertical :deep(.u-button:last-child) {
+  border-start-start-radius: 0;
+  border-start-end-radius: 0;
+  border-end-start-radius: var(--uilo-radius-md);
+  border-end-end-radius: var(--uilo-radius-md);
+}
+</style>

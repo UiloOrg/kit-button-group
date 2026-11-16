@@ -1,0 +1,11 @@
+{
+  "meta.title": "Button Group",
+  "meta.description": "Adjacent buttons sharing borders and corner radius.",
+  "props.size": "Shared size for child buttons; falls back to the global default.",
+  "props.variant": "Shared visual variant for child buttons.",
+  "props.vertical": "Stack buttons vertically.",
+  "props.label": "Accessible name for the group.",
+  "slots.default": "Buttons.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.SizesDemo": "Sizes, variants and vertical layout"
+}
