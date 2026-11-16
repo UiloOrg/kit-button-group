@@ -25,7 +25,7 @@ provide(BUTTON_GROUP_KEY, { size, variant });
     class="u-button-group"
     :class="{ 'u-button-group--vertical': vertical }"
     role="group"
-    :aria-label="label || undefined"
+    v-bind="label ? { 'aria-label': label } : {}"
   >
     <slot />
   </div>
