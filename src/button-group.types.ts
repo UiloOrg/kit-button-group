@@ -1,15 +1,15 @@
-import type { ButtonSize, ButtonVariant } from '@uilo/kit-button';
+import type { ButtonGroupSize, ButtonGroupVariant } from '@uilo/kit-config';
 
 /** 按钮组属性。 */
 export interface Props {
   /**
    * 组内按钮的统一尺寸；不传时使用全局默认尺寸。
    */
-  size?: ButtonSize;
+  size?: ButtonGroupSize;
   /**
    * 组内按钮的统一视觉层级；不传时由按钮自身决定。
    */
-  variant?: ButtonVariant;
+  variant?: ButtonGroupVariant;
   /**
    * 是否纵向排列。
    * @default false

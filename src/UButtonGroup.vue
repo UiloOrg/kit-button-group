@@ -1,6 +1,11 @@
 <script setup lang="ts">
-import { BUTTON_GROUP_KEY, type ButtonSize, type ButtonVariant } from '@uilo/kit-button';
-import { resolveSize, useUiloConfig } from '@uilo/kit-config';
+import {
+  BUTTON_GROUP_KEY,
+  resolveSize,
+  useUiloConfig,
+  type ButtonGroupSize,
+  type ButtonGroupVariant,
+} from '@uilo/kit-config';
 import { computed, provide } from 'vue';
 
 import type { Props, Slots } from './button-group.types';
@@ -12,10 +17,10 @@ const props = withDefaults(defineProps<Props>(), {
 defineSlots<Slots>();
 
 const config = useUiloConfig();
-const size = computed<ButtonSize>(() =>
+const size = computed<ButtonGroupSize>(() =>
   resolveSize(props.size ?? config.value.size, ['sm', 'md', 'lg'] as const),
 );
-const variant = computed<ButtonVariant | undefined>(() => props.variant);
+const variant = computed<ButtonGroupVariant | undefined>(() => props.variant);
 
 provide(BUTTON_GROUP_KEY, { size, variant });
 </script>
