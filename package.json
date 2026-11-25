@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-button-group",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Uilo 前端基础库 UButtonGroup 按钮组",
   "type": "module",
   "main": "./dist/index.js",
@@ -65,7 +65,7 @@
     "vue-tsc": "^2.2.0",
     "@vitest/browser": "2.1.9",
     "playwright": "^1.65.1",
-    "@uilo/kit-button": "^0.1.0"
+    "@uilo/kit-button": "^0.2.0"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged"
@@ -82,5 +82,9 @@
   "publishConfig": {
     "registry": "http://localhost:4873",
     "access": "restricted"
+  },
+  "uilo": {
+    "name": "UButtonGroup",
+    "since": "0.1.0"
   }
 }
