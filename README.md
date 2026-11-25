@@ -1,22 +1,22 @@
-# UButtonGroup 按钮组
+# UButtonGroup Button Group
 
-简体中文 | [English](https://github.com/UiloOrg/kit-button-group/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-button-group/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-紧贴排列的按钮组，共享边框与圆角。
+Adjacent buttons sharing borders and corner radius.
 
-- 分类：基础
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-button-group](https://github.com/UiloOrg/kit-button-group)
+- Category：Basic
+- Since：0.1.0
+- Repository：[UiloOrg/kit-button-group](https://github.com/UiloOrg/kit-button-group)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-button-group
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -27,11 +27,11 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 
 <template>
   <section class="demo-item">
-    <h3 class="demo-item__title">基础分组</h3>
-    <UButtonGroup label="视图切换">
-      <UButton>日</UButton>
-      <UButton>周</UButton>
-      <UButton>月</UButton>
+    <h3 class="demo-item__title">Basic group</h3>
+    <UButtonGroup label="View switch">
+      <UButton>Day</UButton>
+      <UButton>Week</UButton>
+      <UButton>Month</UButton>
     </UButtonGroup>
   </section>
 </template>
@@ -52,24 +52,24 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `SizesDemo.vue`：尺寸与状态
+- `BasicDemo.en-US.vue`: Basic usage
+- `SizesDemo.en-US.vue`: Sizes, variants and vertical layout
 
 ## API
 
-### 属性
+### Props
 
-| 属性        | 类型                 | 默认值  | 说明                                           |
-| ----------- | -------------------- | ------- | ---------------------------------------------- |
-| `size?`     | `ButtonGroupSize`    | `—`     | 组内按钮的统一尺寸；不传时使用全局默认尺寸。   |
-| `variant?`  | `ButtonGroupVariant` | `—`     | 组内按钮的统一视觉层级；不传时由按钮自身决定。 |
-| `vertical?` | `boolean`            | `false` | 是否纵向排列。                                 |
-| `label?`    | `string`             | `—`     | 可访问名称。                                   |
+| Prop        | Type                 | Default | Description                                                      |
+| ----------- | -------------------- | ------- | ---------------------------------------------------------------- |
+| `size?`     | `ButtonGroupSize`    | `—`     | Shared size for child buttons; falls back to the global default. |
+| `variant?`  | `ButtonGroupVariant` | `—`     | Shared visual variant for child buttons.                         |
+| `vertical?` | `boolean`            | `false` | Stack buttons vertically.                                        |
+| `label?`    | `string`             | `—`     | Accessible name for the group.                                   |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明   |
-| --------- | ---- | ------ |
-| `default` | —    | 按钮。 |
+| Slot      | Payload | Description |
+| --------- | ------- | ----------- |
+| `default` | —       | Buttons.    |
