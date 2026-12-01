@@ -12,6 +12,11 @@ export interface Props {
    */
   variant?: ButtonGroupVariant;
   /**
+   * 是否占满父容器宽度。
+   * @default false
+   */
+  block?: boolean;
+  /**
    * 是否纵向排列。
    * @default false
    */
@@ -34,6 +39,7 @@ import { BUTTON_GROUP_KEY, resolveSize, useUiloConfig } from '@uilo/kit-config';
 import { computed, provide } from 'vue';
 
 const props = withDefaults(defineProps<Props>(), {
+  block: false,
   vertical: false,
   label: '',
 });
@@ -51,7 +57,7 @@ provide(BUTTON_GROUP_KEY, { size, variant });
 <template>
   <div
     class="u-button-group"
-    :class="{ 'u-button-group--vertical': vertical }"
+    :class="{ 'u-button-group--vertical': vertical, 'u-button-group--block': block }"
     role="group"
     v-bind="label ? { 'aria-label': label } : {}"
   >
@@ -67,6 +73,19 @@ provide(BUTTON_GROUP_KEY, { size, variant });
 
 .u-button-group--vertical {
   flex-direction: column;
+}
+
+.u-button-group--block {
+  display: flex;
+  width: 100%;
+}
+
+.u-button-group--block :deep(.u-button) {
+  flex: 1;
+}
+
+.u-button-group--block.u-button-group--vertical :deep(.u-button) {
+  flex: none;
 }
 
 .u-button-group :deep(.u-button) {

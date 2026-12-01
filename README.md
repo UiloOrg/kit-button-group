@@ -61,7 +61,7 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 </style>
 ```
 
-### Sizes, variants and vertical layout
+### Sizes, variants, vertical and block layout
 
 ```vue
 <script setup lang="ts">
@@ -86,6 +86,13 @@ import { UButtonGroup } from '@uilo/kit-button-group';
         <UButton>Copy</UButton>
         <UButton>Paste</UButton>
         <UButton>Delete</UButton>
+      </UButtonGroup>
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Block</h3>
+      <UButtonGroup block label="Block">
+        <UButton>Cancel</UButton>
+        <UButton variant="primary">Save</UButton>
       </UButtonGroup>
     </section>
   </div>
@@ -124,6 +131,7 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 | ----------- | -------------------- | ------- | ---------------------------------------------------------------- |
 | `size?`     | `ButtonGroupSize`    | `—`     | Shared size for child buttons; falls back to the global default. |
 | `variant?`  | `ButtonGroupVariant` | `—`     | Shared visual variant for child buttons.                         |
+| `block?`    | `boolean`            | `false` | Fill the parent width.                                           |
 | `vertical?` | `boolean`            | `false` | Stack buttons vertically.                                        |
 | `label?`    | `string`             | `—`     | Accessible name for the group.                                   |
 

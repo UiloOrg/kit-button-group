@@ -42,4 +42,12 @@ describe('UButtonGroup', () => {
     });
     expect(wrapper.classes()).toContain('u-button-group--vertical');
   });
+
+  it('支持占满父容器宽度', () => {
+    const wrapper = mount(UButtonGroup, {
+      props: { block: true },
+      slots: { default: () => h(UButton, null, () => '操作') },
+    });
+    expect(wrapper.classes()).toContain('u-button-group--block');
+  });
 });

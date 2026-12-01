@@ -22,6 +22,13 @@ import { UButtonGroup } from '@uilo/kit-button-group';
         <UButton>Delete</UButton>
       </UButtonGroup>
     </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Block</h3>
+      <UButtonGroup block label="Block">
+        <UButton>Cancel</UButton>
+        <UButton variant="primary">Save</UButton>
+      </UButtonGroup>
+    </section>
   </div>
 </template>
 

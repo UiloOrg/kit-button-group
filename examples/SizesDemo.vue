@@ -22,6 +22,13 @@ import { UButtonGroup } from '@uilo/kit-button-group';
         <UButton>删除</UButton>
       </UButtonGroup>
     </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">占满宽度</h3>
+      <UButtonGroup block label="占满宽度">
+        <UButton>取消</UButton>
+        <UButton variant="primary">保存</UButton>
+      </UButtonGroup>
+    </section>
   </div>
 </template>
 

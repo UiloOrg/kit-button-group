@@ -1,4 +1,12 @@
 {
   "meta.title": "按钮组",
-  "meta.description": "紧贴排列的按钮组，共享边框与圆角。"
+  "meta.description": "紧贴排列的按钮组，共享边框与圆角。",
+  "props.size": "组内按钮的统一尺寸；不传时使用全局默认尺寸。",
+  "props.variant": "组内按钮的统一视觉层级；不传时由按钮自身决定。",
+  "props.block": "是否占满父容器宽度。",
+  "props.vertical": "是否纵向排列。",
+  "props.label": "可访问名称。",
+  "slots.default": "按钮。",
+  "examples.BasicDemo": "基础用法",
+  "examples.SizesDemo": "尺寸、层级、纵向与满宽"
 }

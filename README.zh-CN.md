@@ -61,7 +61,7 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 </style>
 ```
 
-### 尺寸与状态
+### 尺寸、层级、纵向与满宽
 
 ```vue
 <script setup lang="ts">
@@ -86,6 +86,13 @@ import { UButtonGroup } from '@uilo/kit-button-group';
         <UButton>复制</UButton>
         <UButton>粘贴</UButton>
         <UButton>删除</UButton>
+      </UButtonGroup>
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">占满宽度</h3>
+      <UButtonGroup block label="占满宽度">
+        <UButton>取消</UButton>
+        <UButton variant="primary">保存</UButton>
       </UButtonGroup>
     </section>
   </div>
@@ -124,6 +131,7 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 | ----------- | -------------------- | ------- | ---------------------------------------------- |
 | `size?`     | `ButtonGroupSize`    | `—`     | 组内按钮的统一尺寸；不传时使用全局默认尺寸。   |
 | `variant?`  | `ButtonGroupVariant` | `—`     | 组内按钮的统一视觉层级；不传时由按钮自身决定。 |
+| `block?`    | `boolean`            | `false` | 是否占满父容器宽度。                           |
 | `vertical?` | `boolean`            | `false` | 是否纵向排列。                                 |
 | `label?`    | `string`             | `—`     | 可访问名称。                                   |
 
