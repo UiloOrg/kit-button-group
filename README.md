@@ -133,7 +133,7 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 | `variant?`  | `ButtonGroupVariant` | `—`     | Shared visual variant for child buttons.                         |
 | `block?`    | `boolean`            | `false` | Fill the parent width.                                           |
 | `vertical?` | `boolean`            | `false` | Stack buttons vertically.                                        |
-| `label?`    | `string`             | `—`     | Accessible name for the group.                                   |
+| `label?`    | `string`             | `''`    | Accessible name for the group.                                   |
 
 ### Slots
 

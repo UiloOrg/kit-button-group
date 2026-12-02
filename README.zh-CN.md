@@ -133,7 +133,7 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 | `variant?`  | `ButtonGroupVariant` | `—`     | 组内按钮的统一视觉层级；不传时由按钮自身决定。 |
 | `block?`    | `boolean`            | `false` | 是否占满父容器宽度。                           |
 | `vertical?` | `boolean`            | `false` | 是否纵向排列。                                 |
-| `label?`    | `string`             | `—`     | 可访问名称。                                   |
+| `label?`    | `string`             | `''`    | 可访问名称。                                   |
 
 ### 插槽
 

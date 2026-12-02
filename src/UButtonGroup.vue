@@ -35,23 +35,24 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-import { BUTTON_GROUP_KEY, resolveSize, useUiloConfig } from '@uilo/kit-config';
+import { BUTTON_GROUP_KEY, resolveSize, useUiloConfig, useComponentProps } from '@uilo/kit-config';
 import { computed, provide } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   block: false,
   vertical: false,
   label: '',
 });
+const props = useComponentProps('UButtonGroup', rawProps);
 defineSlots<Slots>();
 
 const config = useUiloConfig();
-const size = computed<ButtonGroupSize>(() =>
+const resolvedSize = computed<ButtonGroupSize>(() =>
   resolveSize(props.size ?? config.value.size, ['sm', 'md', 'lg'] as const),
 );
-const variant = computed<ButtonGroupVariant | undefined>(() => props.variant);
+const resolvedVariant = computed<ButtonGroupVariant | undefined>(() => props.variant);
 
-provide(BUTTON_GROUP_KEY, { size, variant });
+provide(BUTTON_GROUP_KEY, { size: resolvedSize, variant: resolvedVariant });
 </script>
 
 <template>
