@@ -94,7 +94,7 @@ provide(BUTTON_GROUP_KEY, { size: resolvedSize, variant: resolvedVariant });
 }
 
 .u-button-group :deep(.u-button:not(:first-child)) {
-  margin-inline-start: -1px;
+  margin-inline-start: calc(-1 * var(--uilo-pixel-offset));
 }
 
 .u-button-group :deep(.u-button:first-child) {
@@ -115,7 +115,7 @@ provide(BUTTON_GROUP_KEY, { size: resolvedSize, variant: resolvedVariant });
 
 .u-button-group--vertical :deep(.u-button:not(:first-child)) {
   margin-inline-start: 0;
-  margin-block-start: -1px;
+  margin-block-start: calc(-1 * var(--uilo-pixel-offset));
 }
 
 .u-button-group--vertical :deep(.u-button:first-child) {
