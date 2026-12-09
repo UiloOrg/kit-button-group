@@ -39,6 +39,8 @@ import { BUTTON_GROUP_KEY, resolveSize, useUiloConfig, useComponentProps } from 
 import { computed, provide } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
+  size: undefined,
+  variant: undefined,
   block: false,
   vertical: false,
   label: '',
@@ -107,7 +109,13 @@ provide(BUTTON_GROUP_KEY, { size: resolvedSize, variant: resolvedVariant });
   border-end-end-radius: var(--uilo-radius-md);
 }
 
-.u-button-group :deep(.u-button:hover),
+@media (hover: hover) and (pointer: fine) {
+  .u-button-group :deep(.u-button:hover) {
+    position: relative;
+    z-index: 1;
+  }
+}
+
 .u-button-group :deep(.u-button:focus-visible) {
   position: relative;
   z-index: 1;
@@ -130,5 +138,37 @@ provide(BUTTON_GROUP_KEY, { size: resolvedSize, variant: resolvedVariant });
   border-start-end-radius: 0;
   border-end-start-radius: var(--uilo-radius-md);
   border-end-end-radius: var(--uilo-radius-md);
+}
+
+@media (width <= 480px) {
+  .u-button-group:not(.u-button-group--vertical) {
+    flex-direction: column;
+  }
+
+  .u-button-group:not(.u-button-group--vertical) :deep(.u-button) {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .u-button-group:not(.u-button-group--vertical) :deep(.u-button:not(:first-child)) {
+    margin-inline-start: 0;
+    margin-block-start: calc(-1 * var(--uilo-pixel-offset));
+  }
+
+  .u-button-group:not(.u-button-group--vertical) :deep(.u-button:first-child) {
+    border-start-start-radius: var(--uilo-radius-md);
+    border-start-end-radius: var(--uilo-radius-md);
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+  }
+
+  .u-button-group:not(.u-button-group--vertical) :deep(.u-button:last-child) {
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+    border-end-start-radius: var(--uilo-radius-md);
+    border-end-end-radius: var(--uilo-radius-md);
+  }
 }
 </style>
