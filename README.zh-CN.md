@@ -12,7 +12,6 @@
 紧贴排列的按钮组，共享边框与圆角。
 
 - 分类：基础
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-button-group](https://github.com/UiloOrg/kit-button-group)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/button-group](https://uiloorg.github.io/kit/zh-CN/components/button-group)
 

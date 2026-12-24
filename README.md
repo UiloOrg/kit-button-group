@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-button-group/blob/main/R
 Adjacent buttons sharing borders and corner radius.
 
 - Category: Basic
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-button-group](https://github.com/UiloOrg/kit-button-group)
 - Documentation: [uiloorg.github.io/kit/components/button-group](https://uiloorg.github.io/kit/components/button-group)
 
