@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-button-group",
   "version": "1.0.0",
-  "description": "Uilo 前端基础库 UButtonGroup 按钮组",
+  "description": "Button group component for the Uilo frontend base library",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
