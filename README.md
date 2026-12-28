@@ -144,17 +144,3 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 | Slot      | Payload | Description |
 | --------- | ------- | ----------- |
 | `default` | —       | Buttons.    |
-
-### Type definitions
-
-#### `ButtonGroupSize`
-
-```ts
-'sm' | 'md' | 'lg';
-```
-
-#### `ButtonGroupVariant`
-
-```ts
-'primary' | 'secondary' | 'ghost' | 'danger';
-```

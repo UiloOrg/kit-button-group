@@ -144,21 +144,3 @@ import { UButtonGroup } from '@uilo/kit-button-group';
 | 插槽      | 参数 | 说明   |
 | --------- | ---- | ------ |
 | `default` | —    | 按钮。 |
-
-### 类型定义
-
-#### `ButtonGroupSize`
-
-按钮组尺寸（与按钮的 `size` 取值一致）。
-
-```ts
-'sm' | 'md' | 'lg';
-```
-
-#### `ButtonGroupVariant`
-
-按钮组变体（与按钮的 `variant` 取值一致）。
-
-```ts
-'primary' | 'secondary' | 'ghost' | 'danger';
-```
